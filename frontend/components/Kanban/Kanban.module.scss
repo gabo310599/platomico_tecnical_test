@@ -1,0 +1,14 @@
+.pk-kanban {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 20px;
+}
+
+.pk-empty {
+	margin-top: 8px;
+	font-size: 0.85rem;
+	color: #9ca3af;
+	font-style: italic;
+}

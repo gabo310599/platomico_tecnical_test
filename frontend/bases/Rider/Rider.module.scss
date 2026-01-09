@@ -1,0 +1,68 @@
+@keyframes animation {
+  0% {
+    transform: scaleX(-1) translateX(4000px);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
+@keyframes appear {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+.pk-rider {
+	height: 100px;
+  
+	&__container {
+	  width: 100px;
+	  height: 100px;
+	  position: relative;
+  
+	  &:hover {
+		opacity: 0.85;
+		transform: scale(0.98);
+		cursor: pointer;
+	  }
+	}
+  
+	&__order {
+	  position: absolute;
+	  top: 5px;          /* ⬅ un poco más arriba */
+	  right: -18px;       /* ⬅ mucho más cerca del rider */
+  
+	  opacity: 0;
+	  border-radius: 999px;
+	  background-color: #f9cc01;
+  
+	  padding: 4px 7px;   /* ⬅ CLAVE: reduce tamaño */
+	  font-size: 0.7rem;  /* ⬅ texto pequeño */
+	  font-weight: 700;
+	  line-height: 1;
+	  white-space: nowrap;
+  
+	  animation: appear 300ms 600ms forwards;
+	}
+  
+	animation: animation 1000ms;
+  }
+  
+
+.pk-riders__container {
+	width: 280px;
+	background-color: #f3f4f6; // gris muy suave
+	border-radius: 14px;
+	padding: 16px;
+}
+
+.pk-riders {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}  
